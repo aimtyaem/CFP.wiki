@@ -74,7 +74,7 @@ CFP-CSV-datasets/
   - Deadline-tracking apps.  
   - Research trend dashboards.  
 - Related projects:  
-  - [ConfDeadlines](https://github.com/example/conference-deadlines) (hypothetical example).  
+  - [CFP WebApp] (https://github.com/aimtyaem/CFP-csv-datasets-).  
 
 ---
 
@@ -83,6 +83,3 @@ CFP-CSV-datasets/
   - [GitHub Issues](https://github.com/aimtyaem/CFP-CSV-datasets/issues).  
 - Maintainer contact: See [aimtyaem’s GitHub profile](https://github.com/aimtyaem).  
 
----
-
-**Note**: This wiki is generated based on assumptions about the repository’s structure and purpose. For exact details, refer to the linked GitHub repository.
