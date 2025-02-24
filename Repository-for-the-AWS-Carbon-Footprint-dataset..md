@@ -74,7 +74,7 @@ CFP-CSV-datasets/
   - Deadline-tracking apps.  
   - Research trend dashboards.  
 - Related projects:  
-  - [CFP WebApp] (https://github.com/aimtyaem/CFP-csv-datasets-).  
+  - [CFP WebApp](https://github.com/aimtyaem/CFP-csv-datasets-).  
 
 ---
 
